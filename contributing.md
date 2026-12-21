@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Street Fighter 6 · Updated 2026-12-20 · Shared under the MIT License*
+*Street Fighter 6 · Updated 2026-12-21 · Shared under the MIT License*
